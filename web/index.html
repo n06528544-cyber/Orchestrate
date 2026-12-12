@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#15101c"><title>Pacer — your marketing thought partner</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="ambient"></div>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand-row"><a class="brand" href="#" id="homeBrand"><span class="brand-mark"><span>✦</span></span><span>pacer<span class="brand-dot">.</span></span></a><button class="icon-button sidebar-toggle" title="Toggle sidebar" aria-label="Toggle sidebar" data-icon="panel"></button></div>
+    <div class="workspace-label">WORKSPACE</div>
+    <button class="new-chat" id="newChat"><span data-icon="plus"></span> New conversation <span class="shortcut">⌘ K</span></button>
+    <div class="nav-title">YOUR SPACE</div>
+    <nav class="navigation"><button class="nav-item active" id="chatNav"><span data-icon="chat"></span> Chat <span class="active-dot"></span></button><button class="nav-item" id="campaignNav"><span data-icon="grid"></span> Campaign library</button><button class="nav-item" id="savedNav"><span data-icon="bookmark"></span> Saved plans</button></nav>
+    <div class="side-divider"></div>
+    <div class="recent-head"><span>RECENT CHATS</span><button id="clearHistory" title="Clear recent chats">•••</button></div>
+    <div id="recentList" class="recent-list"><div class="empty-history">Your conversations will appear here.</div></div>
+    <div class="sidebar-bottom"><div class="side-note"><div class="side-note-icon">✧</div><div><strong>Make every move count.</strong><p>Better decisions start with better questions.</p></div></div><button class="profile" id="profileButton"><span class="avatar">P</span><span class="profile-text"><b>Welcome to Pacer</b><small>Sign in to your workspace</small></span><span data-icon="chevrons"></span></button></div>
+  </aside>
+  <main class="main-panel">
+    <header class="topbar"><div class="topbar-left"><button class="icon-button mobile-menu" id="mobileMenu" aria-label="Open menu" data-icon="menu"></button><span class="top-overline">YOUR AI WORKSPACE</span><span class="top-separator"></span><span class="top-current">New conversation</span></div><div class="top-actions"><span class="status"><span></span> Workspace ready</span><button class="top-button" id="exportBtn"><span data-icon="export"></span> Export</button><button class="icon-button top-more" id="topMore" aria-label="More information" data-icon="more"></button></div></header>
+    <div class="main-scroll" id="mainScroll">
+      <section class="welcome" id="welcome">
+        <div class="orb-wrap"><div class="orb-halo"></div><div class="orb"><div class="orb-shine"></div><span>✦</span></div><div class="orb-sparkle spark-one">✧</div><div class="orb-sparkle spark-two">✦</div></div>
+        <div class="eyebrow"><span></span> YOUR MARKETING THOUGHT PARTNER <span></span></div>
+        <h1>Good ideas start <em>here.</em></h1>
+        <p class="hero-sub">Your space to turn campaign data into your next big move.<br>What would you like to work on today?</p>
+      </section>
+      <section id="conversation" class="conversation hidden" aria-live="polite"></section>
+      <div class="compose-area" id="composeArea">
+        <div class="prompt-label"><span>LET'S GET STARTED</span><span>✦</span></div>
+        <form class="composer" id="chatForm"><label for="promptInput" class="sr-only">Ask Pacer about your campaigns</label><div class="input-row"><span class="input-spark">✦</span><textarea id="promptInput" rows="2" placeholder="Ask Pacer anything about your campaigns..."></textarea></div><div class="composer-bottom"><div class="composer-tools"><button type="button" id="casesTool"><span data-icon="layers"></span> Browse campaigns</button><span class="tool-divider"></span><span class="data-hint"><span></span> Evidence-based insights</span></div><div class="send-wrap"><span class="enter-hint">Press Enter to send</span><button class="send-button" type="submit" aria-label="Send message"><span data-icon="arrow-up"></span></button></div></div></form>
+        <div class="quick-label"><span>NOT SURE WHERE TO START?</span><span class="label-line"></span></div>
+        <div class="suggestion-grid"><button class="suggestion" data-prompt="Show me the Starbucks campaign"><span class="suggest-icon rose" data-icon="sparkles"></span><span class="suggest-copy"><strong>Explore a campaign <span>↗</span></strong><small>Find the story behind the numbers</small></span></button><button class="suggestion" data-prompt="Review the Target campaign budget"><span class="suggest-icon lavender" data-icon="chart"></span><span class="suggest-copy"><strong>Review a budget <span>↗</span></strong><small>See where your next dollar can go</small></span></button><button class="suggestion" data-prompt="Show me the IKEA campaign"><span class="suggest-icon blue" data-icon="bulb"></span><span class="suggest-copy"><strong>Find your next move <span>↗</span></strong><small>Turn insights into a smarter plan</small></span></button></div>
+        <div class="footnote"><span>✧</span> Thoughtful marketing starts here. <span class="footnote-dot">·</span> <span>Plans are based on available campaign data.</span></div>
+      </div>
+    </div>
+  </main>
+</div>
+<div class="overlay hidden" id="libraryOverlay"><div class="modal library-modal"><div class="modal-head"><div><div class="modal-eyebrow">YOUR WORKSPACE</div><h2>Campaign library</h2><p>Explore plans from your campaign dataset.</p></div><button class="icon-button close-modal" aria-label="Close" data-icon="close"></button></div><div class="library-search"><span data-icon="search"></span><input id="libraryInput" placeholder="Search campaigns, brands or case IDs" autocomplete="off"></div><div id="libraryList" class="library-list"></div></div></div>
+<div class="overlay hidden" id="loginOverlay"><div class="login-modal"><div class="login-visual"><div class="login-visual-shade"></div><div class="login-copy"><span class="mini-brand"><span class="mini-mark">✦</span> pacer<span>.</span></span><div><p>SMARTER MOVES START HERE</p><h2>Make every<br>move count<span>.</span></h2><small>Bring your data and your next big idea together.</small></div><div class="login-caption">YOUR MARKETING THOUGHT PARTNER &nbsp; ✦</div></div></div><div class="login-form-wrap"><button class="icon-button close-modal login-close" aria-label="Close" data-icon="close"></button><div class="login-form-inner"><div class="modal-eyebrow">WELCOME TO PACER</div><h2>Welcome back<span>.</span></h2><p>Good to see you again. Let's get to work.</p><form id="loginForm"><label>Email address<input id="emailInput" type="email" placeholder="you@company.com" required></label><label><span id="passwordLabel">Password</span><input id="passwordInput" type="password" placeholder="Enter your password" required minlength="1"></label><div class="login-options"><label><input type="checkbox"> Remember me</label><button type="button" id="forgotPassword">Forgot password?</button></div><button class="login-submit" type="submit">Continue to workspace <span>↗</span></button></form><div class="demo-note">Demo sign-in only. Credentials are not sent or stored.</div><div class="login-bottom">New around here? <button id="demoAccount">Explore the workspace</button></div></div></div></div></div>
+<div class="toast hidden" id="toast"></div>
+<script src="/app.js"></script></body></html>

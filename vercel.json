@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "outputDirectory": "web",
+  "functions": {"api/index.js": {"includeFiles": "output.csv", "maxDuration": 60}},
+  "rewrites": [{"source": "/api/:route*", "destination": "/api/index?route=:route*"}]
+}
