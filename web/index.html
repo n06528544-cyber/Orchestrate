@@ -17,6 +17,13 @@
   <main class="main-panel">
     <header class="topbar"><div class="topbar-left"><button class="icon-button mobile-menu" id="mobileMenu" aria-label="Open menu" data-icon="menu"></button><span class="top-overline">YOUR AI WORKSPACE</span><span class="top-separator"></span><span class="top-current">New conversation</span></div><div class="top-actions"><span class="status"><span></span> Workspace ready</span><button class="top-button" id="exportBtn"><span data-icon="export"></span> Export</button><button class="icon-button top-more" id="topMore" aria-label="More information" data-icon="more"></button></div></header>
     <div class="main-scroll" id="mainScroll">
+      <section class="library-view hidden" id="libraryView" aria-labelledby="libraryTitle">
+        <div class="library-page-head"><div><div class="modal-eyebrow">YOUR CAMPAIGN WORKSPACE</div><h1 id="libraryTitle">Campaign library<span>.</span></h1><p>Explore every campaign, find the right request, and bring it into your chat.</p></div><button class="library-back" id="libraryBack">← Back to chat</button></div>
+        <div class="library-toolbar"><div class="library-page-search"><span data-icon="search"></span><label for="libraryPageInput" class="sr-only">Search all campaigns and case IDs</label><input id="libraryPageInput" placeholder="Search by brand, keyword, or exact case ID..." autocomplete="off"></div><div class="library-count" id="libraryCount" aria-live="polite"></div></div>
+        <div class="library-filters" id="libraryFilters" aria-label="Filter by brand"></div>
+        <div class="library-grid" id="libraryPageList" aria-live="polite"></div>
+        <div class="library-page-footer"><button class="library-load-more hidden" id="libraryLoadMore">Show more campaigns ↓</button></div>
+      </section>
       <section class="welcome" id="welcome">
         <div class="orb-wrap"><div class="orb-halo"></div><div class="orb"><div class="orb-shine"></div><span>✦</span></div><div class="orb-sparkle spark-one">✧</div><div class="orb-sparkle spark-two">✦</div></div>
         <div class="eyebrow"><span></span> YOUR MARKETING THOUGHT PARTNER <span></span></div>
@@ -34,7 +41,7 @@
     </div>
   </main>
 </div>
-<div class="overlay hidden" id="libraryOverlay"><div class="modal library-modal"><div class="modal-head"><div><div class="modal-eyebrow">YOUR WORKSPACE</div><h2>Campaign library</h2><p>Explore plans from your campaign dataset.</p></div><button class="icon-button close-modal" aria-label="Close" data-icon="close"></button></div><div class="library-search"><span data-icon="search"></span><input id="libraryInput" placeholder="Search campaigns, brands or case IDs" autocomplete="off"></div><div id="libraryList" class="library-list"></div></div></div>
+
 <div class="overlay login-first" id="loginOverlay" role="dialog" aria-modal="true" aria-label="Welcome to Pacer"><div class="login-modal"><div class="login-visual"><div class="login-visual-shade"></div><div class="login-copy"><span class="mini-brand"><span class="mini-mark">✦</span> pacer<span>.</span></span><div><p>SMARTER MOVES START HERE</p><h2>Make every<br>move count<span>.</span></h2><small>Bring your data and your next big idea together.</small></div><div class="login-caption">YOUR MARKETING THOUGHT PARTNER &nbsp; ✦</div></div></div><div class="login-form-wrap"><button class="icon-button close-modal login-close" aria-label="Close" data-icon="close"></button><div class="login-form-inner"><div class="modal-eyebrow">WELCOME TO PACER</div><h2>Welcome back<span>.</span></h2><p>Good to see you again. Let's get to work.</p><form id="loginForm"><label>Email address<input id="emailInput" type="email" placeholder="you@company.com" autocomplete="off" required></label><label><span id="passwordLabel">Password</span><input id="passwordInput" type="password" placeholder="Enter your password" autocomplete="off" required minlength="1"></label><div class="login-options"><label><input type="checkbox"> Remember me</label><button type="button" id="forgotPassword">Forgot password?</button></div><button class="login-submit" type="submit">Continue to workspace <span>↗</span></button></form><div class="demo-note">Demo sign-in only. Credentials are not sent or stored.</div><div class="login-bottom">New around here? <button id="demoAccount">Explore the workspace</button></div></div></div></div></div>
 <div class="toast hidden" id="toast"></div>
 <script src="/app.js"></script></body></html>

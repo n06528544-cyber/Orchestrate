@@ -155,7 +155,7 @@ class Handler(SimpleHTTPRequestHandler):
         if p.path=='/api/stats':
             return self.json({'requests':len(REQUESTS),'campaigns':len(set(r['campaign_id'] for r in REQUESTS)),'plans':len(PLANS),'mode':'live AI' if AI_ENABLED else 'precomputed baseline','ai_enabled':AI_ENABLED,'signed_in':bool(self.session())})
         if p.path=='/api/search':return self.json({'results':[compact(r) for r in search(q.get('q',[''])[0])]})
-        if p.path=='/api/cases':return self.json({'results':[compact(r) for r in REQUESTS[:60]]})
+        if p.path=='/api/cases':return self.json({'results':[compact(r) for r in REQUESTS]})
         if p.path=='/api/plan':
             result=plan(q.get('case_id',[''])[0]);return self.json(result or {'error':'Case not found'},200 if result else 404)
         return super().do_GET()
