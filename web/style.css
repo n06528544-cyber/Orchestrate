@@ -3,3 +3,18 @@
 .sidebar-hidden .sidebar{display:none}.sidebar-hidden .mobile-menu{display:grid}.result-option svg{display:inline-block;vertical-align:middle;width:12px;height:12px;margin-right:4px}
 .evidence-details{border-top:1px solid #ffffff10;margin-top:15px;padding-top:10px;font-size:10px}.evidence-details summary{cursor:pointer;color:#d4b5df;list-style:none;display:flex;justify-content:space-between}.evidence-details summary::-webkit-details-marker{display:none}.details-content{color:#a99aaa;overflow-wrap:anywhere;padding-top:12px;line-height:1.7}.details-content strong{color:#d6c7d9}.details-content p{margin:5px 0 12px}
 .ai-answer{white-space:pre-wrap;overflow-wrap:anywhere}
+/* Full-window workspace and a login-first entrance. */
+.app-shell{width:100%;height:100vh;height:100dvh;min-height:0;margin:0;border:0;border-radius:0;box-shadow:none}
+.main-panel{border-radius:0}.sidebar{min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#705377 transparent}
+#loginOverlay{padding:0;background:#1a1220;backdrop-filter:none}
+#loginOverlay .login-modal{position:relative;width:100%;height:100vh;height:100dvh;min-height:0;max-width:none;border:0;border-radius:0;box-shadow:none}
+#loginOverlay .login-visual{width:50%}
+#loginOverlay .login-form-wrap{padding:48px;overflow-y:auto}
+#loginOverlay .login-form-inner{max-width:360px}
+#loginOverlay .login-copy{padding:clamp(32px,5vw,76px)}
+#loginOverlay .login-copy h2{font-size:clamp(35px,4.5vw,64px);letter-spacing:-2px}
+#loginOverlay .login-copy small{font-size:14px}
+#loginOverlay .login-form-inner h2{font-size:clamp(28px,3vw,40px)}
+#loginOverlay.login-first .login-close{display:none}
+@media(max-height:800px){.app-shell{width:100%;height:100vh;height:100dvh;margin:0;min-height:0}.sidebar{padding-top:15px}.brand-row{padding-bottom:18px}.nav-title{padding-top:18px}.side-divider{margin:15px 9px}.side-note{padding:10px}.profile{padding-top:10px}}
+@media(max-width:720px){#loginOverlay .login-modal{display:flex;align-items:center;justify-content:center}#loginOverlay .login-visual{display:block;position:absolute;inset:0;width:100%}#loginOverlay .login-visual-shade{background:linear-gradient(160deg,#21152dc7,#130d1be8)}#loginOverlay .login-copy{display:none}#loginOverlay .login-form-wrap{z-index:1;position:relative;flex:initial;width:min(100%,460px);max-height:100dvh;padding:55px 28px 38px}#loginOverlay .login-form-inner{max-width:none}}
