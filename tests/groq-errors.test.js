@@ -10,7 +10,7 @@ async function call(route, body, cookie) {
 (async()=>{
   const login=await call('login',{access_code:'test-code'}); assert.equal(login.statusCode,200);
   const cookie=login.headers['Set-Cookie'].split(';')[0];
-  for (const [status,expected] of [[401,'API key'],[403,'permissions'],[429,'limit'],[400,'model'],[503,'temporarily']]) {
+  for (const [status,expected] of [[401,'API key'],[403,'permissions'],[429,'limit'],[400,'model'],[503,'temporarily'],[404,'HTTP 404'],[422,'HTTP 422']]) {
     global.fetch=async()=>({ok:false,status});
     const response=await call('chat',{messages:[{role:'user',content:'Hello'}]},cookie);
     assert.equal(response.statusCode,502); assert(response.body.error.includes(expected));
