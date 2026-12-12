@@ -1,0 +1,9 @@
+dataset/
+__pycache__/
+*.pyc
+code.zip
+chat_transcript.zip
+agent-trace*
+log.txt
+
+scored_agent_traces.zip
