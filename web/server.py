@@ -19,7 +19,7 @@ def load():
 REQUESTS,PLANS=load()
 GROQ_KEY=os.environ.get('GROQ_API_KEY','')
 ACCESS_CODE=os.environ.get('PACER_ACCESS_CODE','')
-GROQ_MODEL=os.environ.get('GROQ_MODEL','llama-3.3-70b-versatile')
+GROQ_MODEL=os.environ.get('GROQ_MODEL','openai/gpt-oss-120b')
 AI_ENABLED=bool(GROQ_KEY and ACCESS_CODE)
 SESSIONS={}; LOGIN_ATTEMPTS={}; SESSION_LOCK=threading.Lock()
 SESSION_SECONDS=8*3600

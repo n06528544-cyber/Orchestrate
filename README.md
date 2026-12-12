@@ -14,7 +14,7 @@ Pacer can answer general questions using Groq and attach one relevant local camp
 
 - `GROQ_API_KEY`: a valid, non-exposed Groq key.
 - `PACER_ACCESS_CODE`: a separate, strong, random workspace access code. Enter this code in Pacer's sign-in screen, **not the Groq key**.
-- `GROQ_MODEL` (optional): defaults to `llama-3.3-70b-versatile`.
+- `GROQ_MODEL` (optional): defaults to `openai/gpt-oss-120b`.
 
 Example on a private local terminal, without putting secrets into shell history:
 
